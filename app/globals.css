@@ -32,3 +32,8 @@ pre { margin: 4px 0 0; font-size: 11px; white-space: pre-wrap; word-break: break
   .stage { height: 60vh; }
   .panel { width: 100%; border-left: 0; border-top: 1px solid #222; }
 }
+
+/* Recipient viewer */
+.viewer { height: 100vh; display: flex; flex-direction: column; background: #000; }
+.viewer iframe { flex: 1; width: 100%; border: 0; display: block; }
+.viewer footer { font-size: 11px; color: #777; text-align: center; padding: 6px; }

@@ -14,12 +14,10 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import slideMap from "@/lib/slide-map.json";
+import { deckEmbedUrl, FIGMA_CLIENT_ID, isFigmaOrigin as isFigma } from "@/lib/figma";
 
 const DEFAULT_FILE = "KxgPhboj7wHBScQCRxNeJt";
-const EMBED_HOST = "vs-deck-tracker";
-// Public client id of the VS Figma developer app (it appears in the embed URL, so it is not a secret).
-// NEXT_PUBLIC_FIGMA_CLIENT_ID overrides it.
-const DEFAULT_CLIENT_ID = "B5YdpNMUm13RgL5zBbLyHX";
+
 
 type LogEntry = {
   n: number;
@@ -62,15 +60,6 @@ function findSlide(data: unknown): string | null {
   return ids.length ? `node ${ids[0]} (not in slide map)` : null;
 }
 
-function isFigma(origin: string) {
-  try {
-    const h = new URL(origin).hostname;
-    return h === "figma.com" || h.endsWith(".figma.com");
-  } catch {
-    return false;
-  }
-}
-
 function fmt(ms: number) {
   return `${(ms / 1000).toFixed(1)}s`;
 }
@@ -101,12 +90,8 @@ export default function Phase0() {
     const file = params.get("file") || DEFAULT_FILE;
     const type = params.get("type") || "deck";
     const node = params.get("node");
-    const cid = params.get("nocid") ? "" : params.get("cid") || process.env.NEXT_PUBLIC_FIGMA_CLIENT_ID || DEFAULT_CLIENT_ID;
-    const q = new URLSearchParams({ "embed-host": EMBED_HOST });
-    if (node) q.set("node-id", node.replace(":", "-"));
-    if (cid) q.set("client-id", cid);
-    q.set("footer", "false");
-    const src = `https://embed.figma.com/${type}/${file}?${q.toString()}`;
+    const cid = params.get("nocid") ? "" : params.get("cid") || FIGMA_CLIENT_ID;
+    const src = deckEmbedUrl(file, cid, type, node);
     return { file, type, cid, src, label: params.get("label") || "" };
   }, [params]);
 

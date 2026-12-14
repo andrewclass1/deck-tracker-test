@@ -47,3 +47,21 @@ The documented events (`PRESENTED_NODE_CHANGED`, `INITIAL_LOAD`, `LOGIN_SCREEN_S
 origins registered on an OAuth app: figma.com/developers/apps → create app → Embed API → add the
 Vercel URL (and `http://localhost:3000`) as allowed origins → copy the client id.
 The deck also needs link sharing set so outside viewers can open it.
+
+## Tracked links (Notion back end)
+
+`/v/<slug>` is the recipient page: the deck full-bleed and a one-line footer. It looks the slug up in the
+Notion **Recipients** table (row must be ticked Active), then writes one row per visit to **Views**:
+opened, last seen, visible seconds, slides seen, furthest slide, last slide, time per slide, device,
+browser, country and city.
+
+- An open counts after 3 seconds of the tab being visible. Known bots and link unfurlers are ignored.
+- The row updates every 15 seconds and when the tab is hidden or closed.
+- `?internal=1` once marks your browser as internal, so it is never tracked (`?internal=0` undoes it).
+
+Setup (once):
+1. notion.so/profile/integrations → New integration (internal) → copy its secret.
+2. On the "Deck Tracker (test)" Notion page: ••• → Connections → add that integration.
+3. Vercel → Settings → Environment Variables: `NOTION_TOKEN` = the secret. Redeploy.
+
+`NOTION_RECIPIENTS_DS` and `NOTION_VIEWS_DS` override the data source ids if the tables move.
