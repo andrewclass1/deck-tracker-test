@@ -17,6 +17,9 @@ import slideMap from "@/lib/slide-map.json";
 
 const DEFAULT_FILE = "KxgPhboj7wHBScQCRxNeJt";
 const EMBED_HOST = "vs-deck-tracker";
+// Public client id of the VS Figma developer app (it appears in the embed URL, so it is not a secret).
+// NEXT_PUBLIC_FIGMA_CLIENT_ID overrides it.
+const DEFAULT_CLIENT_ID = "B5YdpNMUm13RgL5zBbLyHX";
 
 type LogEntry = {
   n: number;
@@ -98,7 +101,7 @@ export default function Phase0() {
     const file = params.get("file") || DEFAULT_FILE;
     const type = params.get("type") || "deck";
     const node = params.get("node");
-    const cid = params.get("nocid") ? "" : params.get("cid") || process.env.NEXT_PUBLIC_FIGMA_CLIENT_ID || "";
+    const cid = params.get("nocid") ? "" : params.get("cid") || process.env.NEXT_PUBLIC_FIGMA_CLIENT_ID || DEFAULT_CLIENT_ID;
     const q = new URLSearchParams({ "embed-host": EMBED_HOST });
     if (node) q.set("node-id", node.replace(":", "-"));
     if (cid) q.set("client-id", cid);
