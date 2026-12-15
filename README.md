@@ -1,67 +1,90 @@
-# Deck tracker · Phase 0
+# Deck tracker
 
-A bare test page for the deck tracker idea. It embeds one Figma Slides deck and logs every
-`postMessage` the embed sends, so we can see whether Figma reports slide changes, and whether it
-still does for a viewer who is not logged in to Figma.
+Tracked links for View Source sales decks. Each recipient gets their own link, `/v/<slug>`. The page
+shows a Figma Slides deck full-bleed, and every visit writes a row to Notion with the visible time,
+slides seen and time per slide.
 
-Default deck: **VS Master — Capabilities (Slides)** (`KxgPhboj7wHBScQCRxNeJt`). Node ids that come back
-are matched to slide keys (`CAP-IV-03`) through `lib/slide-map.json`.
+- **Recipients** and **Views** live on the Notion page "Deck Tracker" (Marketing area).
+- The deck is embedded with `embed.figma.com/deck/<file key>`. Figma reports each slide change
+  (`PRESENTED_NODE_CHANGED`), also for viewers who are not logged in to Figma.
+- Slide ids are turned into numbered titles through the deck's slide map in `lib/decks/`.
 
-## Run it
+## Sending a deck
+
+1. Make sure the deck's Figma file is set to "Anyone with the link can view".
+2. In Notion → Deck Tracker → Recipients, add a row: Name, Company, a random Slug (e.g. `k3x9pq`, no
+   names), tick **Active**.
+3. Leave **Figma file** blank to send the evergreen sent deck. For a pitch copy, paste its file key
+   or its Figma link.
+4. Send the URL in the **Link** column. Untick Active to switch the link off.
+
+Open your own link once with `?internal=1` so your browser is never counted (`?internal=0` undoes it).
+
+## Which deck a blank row gets
+
+`lib/decks.ts` holds the default: the evergreen sent deck **VS Capabilities — Sent**
+(`ZnINtC1B2Mg9mXPA047J3g`). To switch it:
+
+- quickest: set `DEFAULT_DECK_FILE` in Vercel to the new file key and redeploy, and
+- add the new deck's slide map to `lib/decks/` and to `MAPS` in `lib/decks.ts`, so visits show slide
+  titles instead of node ids.
+
+A slide map is the JSON from `/mnt/project-files/slides-master/` (`slides_file`, and per slide `key`,
+`sent_index`, `title`, and `slide_id` or `sent_slide_id`/`live_slide_id`). A deck with no map still
+plays and is still tracked; its slide times read `node 2:3` instead of `1 Cover`.
+
+## What counts
+
+- An open counts after 3 seconds of the tab being visible. Known bots and link unfurlers are ignored.
+- The Views row updates every 15 seconds and when the tab is hidden or closed.
+- "Completed" is ticked when the last slide of a mapped deck is reached.
+
+## Setup
+
+Environment variables (Vercel → Settings → Environment Variables):
+
+| Variable | Needed | What |
+| --- | --- | --- |
+| `NOTION_TOKEN` | yes | Secret of the Notion integration "Deck Tracker Test". The integration must be connected to the Deck Tracker page. |
+| `DEFAULT_DECK_FILE` | no | File key of the deck for rows with no Figma file. Default in `lib/decks.ts`. |
+| `NOTION_RECIPIENTS_DS`, `NOTION_VIEWS_DS` | no | Data source ids, if the tables are ever rebuilt. |
+| `NEXT_PUBLIC_FIGMA_CLIENT_ID` | no | Figma app client id. Default `B5YdpNMUm13RgL5zBbLyHX`. |
+| `HOME_REDIRECT_URL` | no | Where `/` sends people. Default `https://view-source.com`. |
+
+Figma app (figma.com/developers/apps → the VS app → Embed API): every address the tracker is served
+from must be an allowed origin, or Figma sends no slide events and every visit shows 0 slides.
+Add `https://decks.view-source.com` when the custom domain goes live, and keep the vercel.app address.
+
+### Custom domain (decks.view-source.com)
+
+1. Vercel → project → Settings → Domains → Add `decks.view-source.com`.
+2. At the DNS host for view-source.com add the record Vercel shows, normally:
+   `CNAME  decks  →  cname.vercel-dns.com` (Vercel may show a project-specific target such as
+   `xxxx.vercel-dns-017.com`; use the one it shows).
+3. Wait for Vercel to show "Valid Configuration". The SSL certificate is issued automatically.
+4. Add `https://decks.view-source.com` to the Figma app's allowed origins (above).
+5. In Notion, change the Recipients **Link** formula to
+   `"https://decks.view-source.com/v/" + prop("Slug")`.
+Old vercel.app links keep working.
+
+## Routes
+
+| Route | What |
+| --- | --- |
+| `/v/<slug>` | Recipient page. |
+| `/api/track` | Open and update events from the recipient page. |
+| `/debug` | Embed test page: logs every message the embed sends. `?file=`, `type=deck\|slides\|proto`, `node=`, `cid=`, `nocid=1`, `label=`. |
+| `/api/log` | Receives `/debug` runs and prints them to the Vercel runtime log. |
+| `/` | Redirects to view-source.com. |
+
+## Develop
 
 ```
 npm install
 npm run dev        # http://localhost:3000
+npm run lint
+npm run typecheck
+npm run build
 ```
 
-On Vercel: import the repo, no settings needed. Add `NEXT_PUBLIC_FIGMA_CLIENT_ID` once a Figma
-OAuth app exists (see below), then redeploy.
-
-## Query params
-
-| Param | Meaning |
-| --- | --- |
-| `file=<key>` | Another Figma file. Default is the capabilities master. |
-| `type=deck\|slides\|proto` | Embed path. Default `deck`. |
-| `node=<id>` | Start node (needed for `proto`). |
-| `cid=<client id>` | Use this client id instead of the env var. |
-| `nocid=1` | Leave the client id off, to compare. |
-| `label=<text>` | Tag a run in the server log, e.g. `iphone-private`. |
-
-## What to try
-
-1. Signed in to Figma, normal window: page through the deck. Do messages appear on the right?
-2. Same in a private window (not signed in). Does the deck load at all, and do messages appear?
-3. On a phone.
-4. With and without a client id.
-
-Each run's Figma messages are also POSTed to `/api/log` and printed, so runs on other devices show up
-in Vercel's runtime logs. "Copy log" puts the whole run on the clipboard.
-
-Pass: a slide-change message arrives in the logged-out window with an id that maps to a slide.
-Fail: we build our own image-based slide viewer from the stills (spec, Phase 4).
-
-## Figma Embed API setup (needs a Figma admin)
-
-The documented events (`PRESENTED_NODE_CHANGED`, `INITIAL_LOAD`, `LOGIN_SCREEN_SHOWN`, …) only reach
-origins registered on an OAuth app: figma.com/developers/apps → create app → Embed API → add the
-Vercel URL (and `http://localhost:3000`) as allowed origins → copy the client id.
-The deck also needs link sharing set so outside viewers can open it.
-
-## Tracked links (Notion back end)
-
-`/v/<slug>` is the recipient page: the deck full-bleed and a one-line footer. It looks the slug up in the
-Notion **Recipients** table (row must be ticked Active), then writes one row per visit to **Views**:
-opened, last seen, visible seconds, slides seen, furthest slide, last slide, time per slide, device,
-browser, country and city.
-
-- An open counts after 3 seconds of the tab being visible. Known bots and link unfurlers are ignored.
-- The row updates every 15 seconds and when the tab is hidden or closed.
-- `?internal=1` once marks your browser as internal, so it is never tracked (`?internal=0` undoes it).
-
-Setup (once):
-1. notion.so/profile/integrations → New integration (internal) → copy its secret.
-2. On the "Deck Tracker (test)" Notion page: ••• → Connections → add that integration.
-3. Vercel → Settings → Environment Variables: `NOTION_TOKEN` = the secret. Redeploy.
-
-`NOTION_RECIPIENTS_DS` and `NOTION_VIEWS_DS` override the data source ids if the tables move.
+Production deploys from `main`. Work on a branch and open a pull request; Vercel builds a preview for it.

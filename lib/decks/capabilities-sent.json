@@ -1,0 +1,398 @@
+{
+ "deck": "VS Capabilities \u2014 Sent (logged-out)",
+ "slides_file": "ZnINtC1B2Mg9mXPA047J3g",
+ "generated": "2026-12-15",
+ "notes": "Sent copy of the master with no LIVE twins. Same keys as slide-map.json; slide_id is this file's node id.",
+ "slides": [
+  {
+   "key": "CAP-0-01",
+   "sent_index": 1,
+   "title": "Cover",
+   "section": "Open",
+   "slide_id": "2:3",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "54:5019"
+   }
+  },
+  {
+   "key": "CAP-I-01",
+   "sent_index": 2,
+   "title": "Chapter I contents",
+   "section": "I \u00b7 About us",
+   "slide_id": "2:6",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "54:5155"
+   }
+  },
+  {
+   "key": "CAP-I-02",
+   "sent_index": 3,
+   "title": "About summary",
+   "section": "I \u00b7 About us",
+   "slide_id": "2:8",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "54:5179"
+   }
+  },
+  {
+   "key": "CAP-I-03",
+   "sent_index": 4,
+   "title": "Facts",
+   "section": "I \u00b7 About us",
+   "slide_id": "2:10",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "54:5219"
+   }
+  },
+  {
+   "key": "CAP-I-04",
+   "sent_index": 5,
+   "title": "Capabilities",
+   "section": "I \u00b7 About us",
+   "slide_id": "2:12",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "66:8312"
+   }
+  },
+  {
+   "key": "CAP-I-05",
+   "sent_index": 6,
+   "title": "Partners",
+   "section": "I \u00b7 About us",
+   "slide_id": "2:14",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "66:8488"
+   }
+  },
+  {
+   "key": "CAP-I-06",
+   "sent_index": 7,
+   "title": "Team",
+   "section": "I \u00b7 About us",
+   "slide_id": "2:16",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "64:7737"
+   }
+  },
+  {
+   "key": "CAP-II-01",
+   "sent_index": 8,
+   "title": "Chapter II contents",
+   "section": "II \u00b7 Why us",
+   "slide_id": "2:19",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "58:6804"
+   }
+  },
+  {
+   "key": "CAP-II-02",
+   "sent_index": 9,
+   "title": "Statement",
+   "section": "II \u00b7 Why us",
+   "slide_id": "2:21",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "60:6075"
+   }
+  },
+  {
+   "key": "CAP-II-03",
+   "sent_index": 10,
+   "title": "Three reasons",
+   "section": "II \u00b7 Why us",
+   "slide_id": "2:23",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "60:6237"
+   }
+  },
+  {
+   "key": "CAP-II-04",
+   "sent_index": 11,
+   "title": "Quote",
+   "section": "II \u00b7 Why us",
+   "slide_id": "2:25",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "60:6404"
+   }
+  },
+  {
+   "key": "CAP-II-05",
+   "sent_index": 12,
+   "title": "AI in the studio",
+   "section": "II \u00b7 Why us",
+   "slide_id": "2:27",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "60:6565"
+   }
+  },
+  {
+   "key": "CAP-III-01",
+   "sent_index": 13,
+   "title": "Chapter III contents",
+   "section": "III \u00b7 How we work",
+   "slide_id": "2:30",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "58:6981"
+   }
+  },
+  {
+   "key": "CAP-III-02",
+   "sent_index": 14,
+   "title": "Three ways in",
+   "section": "III \u00b7 How we work",
+   "slide_id": "2:32",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "61:6531"
+   }
+  },
+  {
+   "key": "CAP-III-03",
+   "sent_index": 15,
+   "title": "Vision sprint",
+   "section": "III \u00b7 How we work",
+   "slide_id": "2:34",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "61:6703"
+   }
+  },
+  {
+   "key": "CAP-III-04",
+   "sent_index": 16,
+   "title": "Design + dev sprint",
+   "section": "III \u00b7 How we work",
+   "slide_id": "2:36",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "61:6878"
+   }
+  },
+  {
+   "key": "CAP-III-05",
+   "sent_index": 17,
+   "title": "Embedded team",
+   "section": "III \u00b7 How we work",
+   "slide_id": "2:38",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "61:7071"
+   }
+  },
+  {
+   "key": "CAP-III-06",
+   "sent_index": 18,
+   "title": "Rate card",
+   "section": "III \u00b7 How we work",
+   "slide_id": "2:40",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "61:7237"
+   }
+  },
+  {
+   "key": "CAP-IV-01",
+   "sent_index": 19,
+   "title": "Chapter IV contents",
+   "section": "IV \u00b7 Selected work",
+   "slide_id": "2:43",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "58:7158"
+   }
+  },
+  {
+   "key": "CAP-IV-02",
+   "sent_index": 20,
+   "title": "Selected work index",
+   "section": "IV \u00b7 Selected work",
+   "slide_id": "2:45",
+   "case_record": null,
+   "link": "https://view-source.com/work",
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "123:11242"
+   }
+  },
+  {
+   "key": "CAP-IV-03",
+   "sent_index": 21,
+   "title": "Case \u00b7 Bandit",
+   "section": "IV \u00b7 Selected work",
+   "slide_id": "2:49",
+   "case_record": "bandit",
+   "link": "https://view-source.com/work/bandit",
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "123:11595"
+   }
+  },
+  {
+   "key": "CAP-IV-04",
+   "sent_index": 22,
+   "title": "Case \u00b7 Kajun",
+   "section": "IV \u00b7 Selected work",
+   "slide_id": "2:62",
+   "case_record": "kajun",
+   "link": "https://krewe.kajun.com",
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "123:11694"
+   }
+  },
+  {
+   "key": "CAP-IV-05",
+   "sent_index": 23,
+   "title": "Case \u00b7 ICON",
+   "section": "IV \u00b7 Selected work",
+   "slide_id": "2:75",
+   "case_record": "icon",
+   "link": "https://view-source.com/work/icon-titan",
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "116:10279"
+   }
+  },
+  {
+   "key": "CAP-IV-06",
+   "sent_index": 24,
+   "title": "Case \u00b7 Melius",
+   "section": "IV \u00b7 Selected work",
+   "slide_id": "2:88",
+   "case_record": "melius",
+   "link": "https://view-source.com/work/melius",
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "123:11809"
+   }
+  },
+  {
+   "key": "CAP-IV-07",
+   "sent_index": 25,
+   "title": "Index of other work",
+   "section": "IV \u00b7 Selected work",
+   "slide_id": "2:101",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "75:9619"
+   }
+  },
+  {
+   "key": "CAP-V-01",
+   "sent_index": 26,
+   "title": "Chapter V contents",
+   "section": "V \u00b7 Side by side",
+   "slide_id": "2:104",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "58:7335"
+   }
+  },
+  {
+   "key": "CAP-V-02",
+   "sent_index": 27,
+   "title": "How we plug in",
+   "section": "V \u00b7 Side by side",
+   "slide_id": "2:106",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "62:7101"
+   }
+  },
+  {
+   "key": "CAP-V-03",
+   "sent_index": 28,
+   "title": "Around the clock",
+   "section": "V \u00b7 Side by side",
+   "slide_id": "2:108",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "62:7277"
+   }
+  },
+  {
+   "key": "CAP-V-04",
+   "sent_index": 29,
+   "title": "References",
+   "section": "V \u00b7 Side by side",
+   "slide_id": "2:110",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "62:7463"
+   }
+  },
+  {
+   "key": "CAP-V-05",
+   "sent_index": 30,
+   "title": "Next step",
+   "section": "V \u00b7 Side by side",
+   "slide_id": "2:112",
+   "case_record": null,
+   "link": null,
+   "source": {
+    "file": "wstEwmUjTwBlqOu83w2gtW",
+    "node": "62:7642"
+   }
+  }
+ ]
+}
