@@ -11,7 +11,25 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   if (!notionConfigured()) {
     return <p style={{ padding: 24 }}>Tracker not configured: NOTION_TOKEN is missing in Vercel.</p>;
   }
-  const recipient = await findRecipient(slug);
+  let recipient;
+  try {
+    recipient = await findRecipient(slug);
+  } catch (e) {
+    // Show why instead of a bare server error, so a setup fault is easy to spot.
+    const msg = e instanceof Error ? e.message : String(e);
+    const hint = /\b401\b/.test(msg)
+      ? "NOTION_TOKEN is wrong or revoked. Copy the integration's secret into Vercel again and redeploy."
+      : /\b404\b|object_not_found/.test(msg)
+        ? "The Notion integration can't see the Recipients table. In Notion open \"Deck Tracker (test)\", ••• menu, Connections, and add the integration."
+        : "Notion returned an error.";
+    console.error("[track] recipient lookup failed", msg);
+    return (
+      <div style={{ padding: 24, fontFamily: "system-ui", maxWidth: 720 }}>
+        <p><b>Tracker can't reach Notion.</b> {hint}</p>
+        <pre style={{ whiteSpace: "pre-wrap", fontSize: 12, opacity: 0.7 }}>{msg.slice(0, 600)}</pre>
+      </div>
+    );
+  }
   if (!recipient) notFound();
   return <Viewer slug={slug} file={recipient.file || DEFAULT_FILE} />;
 }
