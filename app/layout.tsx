@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Deck tracker · Phase 0",
+  title: "View Source",
   robots: { index: false, follow: false },
 };
 

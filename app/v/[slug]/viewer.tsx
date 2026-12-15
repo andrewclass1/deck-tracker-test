@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { deckEmbedUrl, isFigmaOrigin } from "@/lib/figma";
-import { lookupSlide, SLIDE_COUNT } from "@/lib/slides";
+import { getDeck, lookupSlide } from "@/lib/decks";
 
 const OPEN_AFTER_MS = 3000; // filters out link scanners and quick previews
 const UPDATE_EVERY_MS = 15000;
@@ -104,13 +104,14 @@ export default function Viewer({ slug, file }: { slug: string; file: string }) {
       const msg = e.data;
       if (!msg || msg.type !== "PRESENTED_NODE_CHANGED") return;
       const nodeId = String(msg.data?.presentedNodeId ?? "");
-      const info = lookupSlide(nodeId);
+      const info = lookupSlide(file, nodeId);
       const index = info?.index ?? 0;
       const label = info ? `${info.index} ${info.title}` : `node ${nodeId}`;
       if (!s.times.has(label)) s.times.set(label, { index, label, ms: 0 });
       s.current = label;
       s.furthest = Math.max(s.furthest, index);
-      if (index >= SLIDE_COUNT) s.completed = true;
+      const count = getDeck(file)?.count ?? 0;
+      if (count && index >= count) s.completed = true;
       s.dirty = true;
     };
 
@@ -129,7 +130,7 @@ export default function Viewer({ slug, file }: { slug: string; file: string }) {
       window.removeEventListener("pagehide", onHide);
       document.removeEventListener("visibilitychange", onVisibility);
     };
-  }, [slug]);
+  }, [slug, file]);
 
   return (
     <main className="viewer">
