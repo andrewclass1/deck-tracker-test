@@ -1,0 +1,459 @@
+{
+ "deck": "VS Master · Capabilities",
+ "slides_file": "rajAx7BG2EMOOzR0K5DiEp",
+ "generated": "2026-12-15",
+ "notes": "Native Figma Slides master built from library components. Match slides by slide_id. The key (CAP-IV-03) is the name of the library layout each slide instances. sent_index counts presented slides only; the read-me slide (2:22901) and the 9 LIVE slots (live_slide_id) are skipped. Older stills-based map: archive/ARCHIVE-slide-map-stills-2026-12-15.json.",
+ "readme_slide_id": "2:22901",
+ "slides": [
+  {
+   "key": "CAP-0-01",
+   "sent_index": 1,
+   "title": "Cover",
+   "section": "Open",
+   "module": "Open",
+   "slide_id": "2:11151",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18947"
+   }
+  },
+  {
+   "key": "CAP-I-01",
+   "sent_index": 2,
+   "title": "Chapter I contents",
+   "section": "I · About us",
+   "module": "About us",
+   "slide_id": "2:11282",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18955"
+   }
+  },
+  {
+   "key": "CAP-I-02",
+   "sent_index": 3,
+   "title": "About summary",
+   "section": "I · About us",
+   "module": "About us",
+   "slide_id": "2:11590",
+   "live_slide_id": "2:11943",
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18957"
+   }
+  },
+  {
+   "key": "CAP-I-03",
+   "sent_index": 4,
+   "title": "Facts",
+   "section": "I · About us",
+   "module": "About us",
+   "slide_id": "2:12169",
+   "live_slide_id": "2:13042",
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18958"
+   }
+  },
+  {
+   "key": "CAP-I-04",
+   "sent_index": 5,
+   "title": "Capabilities",
+   "section": "I · About us",
+   "module": "About us",
+   "slide_id": "2:13513",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18959"
+   }
+  },
+  {
+   "key": "CAP-I-05",
+   "sent_index": 6,
+   "title": "Partners",
+   "section": "I · About us",
+   "module": "About us",
+   "slide_id": "2:13820",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18960"
+   }
+  },
+  {
+   "key": "CAP-I-06",
+   "sent_index": 7,
+   "title": "Team",
+   "section": "I · About us",
+   "module": "About us",
+   "slide_id": "2:14141",
+   "live_slide_id": "2:15382",
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18961"
+   }
+  },
+  {
+   "key": "CAP-II-01",
+   "sent_index": 8,
+   "title": "Chapter II contents",
+   "section": "II · Why us",
+   "module": "Why us",
+   "slide_id": "2:15949",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18962"
+   }
+  },
+  {
+   "key": "CAP-II-02",
+   "sent_index": 9,
+   "title": "Statement",
+   "section": "II · Why us",
+   "module": "Why us",
+   "slide_id": "2:16255",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18964"
+   }
+  },
+  {
+   "key": "CAP-II-03",
+   "sent_index": 10,
+   "title": "Three reasons",
+   "section": "II · Why us",
+   "module": "Why us",
+   "slide_id": "2:16544",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18965"
+   }
+  },
+  {
+   "key": "CAP-II-04",
+   "sent_index": 11,
+   "title": "Quote",
+   "section": "II · Why us",
+   "module": "Why us",
+   "slide_id": "2:16848",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18966"
+   }
+  },
+  {
+   "key": "CAP-II-05",
+   "sent_index": 12,
+   "title": "AI in the studio",
+   "section": "II · Why us",
+   "module": "Why us",
+   "slide_id": "2:17165",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18967"
+   }
+  },
+  {
+   "key": "CAP-III-01",
+   "sent_index": 13,
+   "title": "Chapter III contents",
+   "section": "III · How we work",
+   "module": "How we work",
+   "slide_id": "2:17486",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18968"
+   }
+  },
+  {
+   "key": "CAP-III-02",
+   "sent_index": 14,
+   "title": "Three ways in",
+   "section": "III · How we work",
+   "module": "How we work",
+   "slide_id": "2:17792",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18970"
+   }
+  },
+  {
+   "key": "CAP-III-03",
+   "sent_index": 15,
+   "title": "Vision sprint",
+   "section": "III · How we work",
+   "module": "How we work",
+   "slide_id": "2:18091",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18971"
+   }
+  },
+  {
+   "key": "CAP-III-04",
+   "sent_index": 16,
+   "title": "Design + dev sprint",
+   "section": "III · How we work",
+   "module": "How we work",
+   "slide_id": "2:18402",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18972"
+   }
+  },
+  {
+   "key": "CAP-III-05",
+   "sent_index": 17,
+   "title": "Embedded team",
+   "section": "III · How we work",
+   "module": "How we work",
+   "slide_id": "2:18722",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18973"
+   }
+  },
+  {
+   "key": "CAP-III-06",
+   "sent_index": 18,
+   "title": "Rate card",
+   "section": "III · How we work",
+   "module": "How we work",
+   "slide_id": "2:19030",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18974"
+   }
+  },
+  {
+   "key": "CAP-IV-01",
+   "sent_index": 19,
+   "title": "Chapter IV contents",
+   "section": "IV · Selected work",
+   "module": "Selected work",
+   "slide_id": "2:19343",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18975"
+   }
+  },
+  {
+   "key": "CAP-IV-02",
+   "sent_index": 20,
+   "title": "Selected work index",
+   "section": "IV · Selected work",
+   "module": "Selected work",
+   "slide_id": "2:19649",
+   "live_slide_id": "2:20328",
+   "case_record": null,
+   "source": {
+    "library": "VS Case Library",
+    "file": "vEGUFzt4rp7jRdj3QBHWgb",
+    "component": "2003:3333"
+   }
+  },
+  {
+   "key": "CAP-IV-03",
+   "sent_index": 21,
+   "title": "Case · Bandit",
+   "section": "IV · Selected work",
+   "module": "Selected work",
+   "slide_id": "2:20686",
+   "live_slide_id": "2:20713",
+   "case_record": "bandit",
+   "source": {
+    "library": "VS Case Library",
+    "file": "vEGUFzt4rp7jRdj3QBHWgb",
+    "component": "2003:3275"
+   }
+  },
+  {
+   "key": "CAP-IV-04",
+   "sent_index": 22,
+   "title": "Case · Kajun",
+   "section": "IV · Selected work",
+   "module": "Selected work",
+   "slide_id": "2:20730",
+   "live_slide_id": "2:20757",
+   "case_record": "kajun",
+   "source": {
+    "library": "VS Case Library",
+    "file": "vEGUFzt4rp7jRdj3QBHWgb",
+    "component": "2003:3289"
+   }
+  },
+  {
+   "key": "CAP-IV-05",
+   "sent_index": 23,
+   "title": "Case · ICON",
+   "section": "IV · Selected work",
+   "module": "Selected work",
+   "slide_id": "2:20774",
+   "live_slide_id": "2:20801",
+   "case_record": "icon",
+   "source": {
+    "library": "VS Case Library",
+    "file": "vEGUFzt4rp7jRdj3QBHWgb",
+    "component": "2003:3303"
+   }
+  },
+  {
+   "key": "CAP-IV-06",
+   "sent_index": 24,
+   "title": "Case · Melius",
+   "section": "IV · Selected work",
+   "module": "Selected work",
+   "slide_id": "2:20818",
+   "live_slide_id": "2:20845",
+   "case_record": "melius",
+   "source": {
+    "library": "VS Case Library",
+    "file": "vEGUFzt4rp7jRdj3QBHWgb",
+    "component": "2003:3317"
+   }
+  },
+  {
+   "key": "CAP-IV-07",
+   "sent_index": 25,
+   "title": "Index of other work",
+   "section": "IV · Selected work",
+   "module": "Selected work",
+   "slide_id": "2:20862",
+   "live_slide_id": "2:21236",
+   "case_record": null,
+   "source": {
+    "library": "VS Case Library",
+    "file": "vEGUFzt4rp7jRdj3QBHWgb",
+    "component": "2003:3334"
+   }
+  },
+  {
+   "key": "CAP-V-01",
+   "sent_index": 26,
+   "title": "Chapter V contents",
+   "section": "V · Side by side",
+   "module": "Side by side",
+   "slide_id": "2:21498",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18977"
+   }
+  },
+  {
+   "key": "CAP-V-02",
+   "sent_index": 27,
+   "title": "How we plug in",
+   "section": "V · Side by side",
+   "module": "Side by side",
+   "slide_id": "2:21804",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18979"
+   }
+  },
+  {
+   "key": "CAP-V-03",
+   "sent_index": 28,
+   "title": "Around the clock",
+   "section": "V · Side by side",
+   "module": "Side by side",
+   "slide_id": "2:22107",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18980"
+   }
+  },
+  {
+   "key": "CAP-V-04",
+   "sent_index": 29,
+   "title": "References",
+   "section": "V · Side by side",
+   "module": "Side by side",
+   "slide_id": "2:22430",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18981"
+   }
+  },
+  {
+   "key": "CAP-V-05",
+   "sent_index": 30,
+   "title": "Next step",
+   "section": "V · Side by side",
+   "module": "Side by side",
+   "slide_id": "2:22736",
+   "live_slide_id": null,
+   "case_record": null,
+   "source": {
+    "library": "VS Deck System",
+    "file": "ftwKHmrXK3Ykexl0xDljPm",
+    "component": "2001:18982"
+   }
+  }
+ ]
+}
