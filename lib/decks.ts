@@ -6,8 +6,11 @@
 //   - change FALLBACK_DEFAULT below.
 // To add a deck: drop its slide map into lib/decks/ and add it to MAPS.
 // The file key must match the map's "slides_file", or the deck shows node ids instead of titles.
-import master from "@/lib/decks/capabilities-master.json";
-import sent from "@/lib/decks/capabilities-sent.json";
+import evergreen from "@/lib/decks/evergreen-sent.json";
+import master from "@/lib/decks/master.json";
+// Earlier files, kept so old links and Views rows keep slide titles.
+import oldMaster from "@/lib/decks/archive-capabilities-master.json";
+import oldSent from "@/lib/decks/archive-capabilities-sent.json";
 
 // Slide maps come in two shapes: the master (sent + LIVE twin ids) and a plain deck (slide_id).
 type MapSlide = {
@@ -20,10 +23,10 @@ type MapSlide = {
 };
 type SlideMapFile = { deck: string; slides_file: string; slides: MapSlide[] };
 
-const MAPS: SlideMapFile[] = [sent, master];
+const MAPS: SlideMapFile[] = [evergreen, master, oldSent, oldMaster];
 
-// The evergreen sent deck: static, no LIVE twins, link-viewable. "VS Capabilities — Sent".
-const FALLBACK_DEFAULT = "ZnINtC1B2Mg9mXPA047J3g";
+// The evergreen sent deck: static, no LIVE twins, link-viewable. "VS Capabilities · Evergreen (sent)".
+const FALLBACK_DEFAULT = "g0YvTbSCLuYCCGqkIBbBOV";
 
 export const DEFAULT_DECK_FILE = (process.env.DEFAULT_DECK_FILE || FALLBACK_DEFAULT).trim();
 

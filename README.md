@@ -22,8 +22,10 @@ Open your own link once with `?internal=1` so your browser is never counted (`?i
 
 ## Which deck a blank row gets
 
-`lib/decks.ts` holds the default: the evergreen sent deck **VS Capabilities — Sent**
-(`ZnINtC1B2Mg9mXPA047J3g`). To switch it:
+`lib/decks.ts` holds the default: the evergreen sent deck **VS Capabilities · Evergreen (sent)**
+(`g0YvTbSCLuYCCGqkIBbBOV`, in the Figma project Sales · Sent). Its map is `lib/decks/evergreen-sent.json`;
+the master `VS Master · Capabilities` (`rajAx7BG2EMOOzR0K5DiEp`) is `lib/decks/master.json`. The
+`archive-*` maps keep earlier files labelled. To switch it:
 
 - quickest: set `DEFAULT_DECK_FILE` in Vercel to the new file key and redeploy, and
 - add the new deck's slide map to `lib/decks/` and to `MAPS` in `lib/decks.ts`, so visits show slide
